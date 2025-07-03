@@ -1,5 +1,3 @@
-# Como editar o conteúdo do site
-
 Este documento explica como alterar os textos, imagens e botões do site usando arquivos Markdown, de forma simples e segura.
 
 ## 📚 Índice
