@@ -1,4 +1,4 @@
-## 📚 Para a cliente: Como editar o conteúdo do site  
+## 📚 Introdução
 
 A Wiki do projeto inclui:  
 - Explicação de onde estão os arquivos de texto (Markdown);
@@ -8,3 +8,5 @@ A Wiki do projeto inclui:
 - Link de contato direto com o desenvolvedor.
 
 A cliente pode editar os arquivos diretamente na interface do GitHub, pela branch conteudo, com deploy automático após salvar.
+
+## Como editar o conteúdo do site  
