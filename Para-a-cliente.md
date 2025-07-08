@@ -9,4 +9,4 @@ A Wiki do projeto inclui:
 
 A cliente pode editar os arquivos diretamente na interface do GitHub, pela branch conteudo, com deploy automático após salvar.
 
-## Como editar o conteúdo do site  
+Para mais informações sobre como editar o conteúdo do site, acesse o guia [Como Editar o Conteúdo do Site](https://github.com/PinheiroCosta/lexyweb/wiki/Como-Editar-o-Conte%C3%BAdo-do-site)
